@@ -10,4 +10,5 @@ app.MapGet("/api/health", () => Results.Ok(new { status = "ok", meals = catalog.
 app.MapGet("/api/catalog", () => catalog);
 app.MapPost("/api/recommend", (Request request) => request.Valid() ? Results.Ok(engine.Rank(request)) : Results.BadRequest("Invalid date, slot, or profile."));
 app.MapPost("/api/plan", (Request request) => request.Valid() ? Results.Ok(engine.Plan(request)) : Results.BadRequest("Invalid date, slot, or profile."));
+app.MapGet("/api/auth-config", () => Results.Ok(new { url = app.Configuration["SUPABASE_URL"] ?? "", key = app.Configuration["SUPABASE_PUBLISHABLE_KEY"] ?? "" }));
 app.Run();
