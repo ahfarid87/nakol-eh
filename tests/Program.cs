@@ -1,0 +1,21 @@
+using System.Text.Json;
+using NakolEh;
+var catalog = JsonSerializer.Deserialize<Catalog>(File.ReadAllText("wwwroot/catalog.json"), new JsonSerializerOptions(JsonSerializerDefaults.Web))!;
+var engine = new Recommender(catalog.Meals);
+var p = new Profile(); var r = new Request(p, "2026-12-20", "lunch");
+void Check(bool condition, string message) { if (!condition) throw new Exception(message); }
+double Score(Request q, string id) => engine.Rank(q).Single(s => s.Meal.Id == id).Score;
+Check(r.Valid(), "request validation");
+Check(engine.Rank(r).All(s => s.Meal.Slots.Contains("lunch")), "slot");
+Check(!engine.Rank(r with { Profile = p with { Blocked = ["bechamel"], Avoid = ["fish"], Targets = new() { ["salmon"] = 0 } } }).Any(s => s.Meal.Id == "bechamel" || s.Meal.Ingredients.Contains("fish") || s.Meal.Group == "salmon"), "exclusions");
+Check(engine.Rank(r with { Profile = p with { AllowShopping = false } }).Count == 0, "unknown pantry strict");
+var pantry = catalog.Meals.Single(m => m.Id == "bechamel").Ingredients.ToDictionary(i => i, _ => "home");
+Check(engine.Rank(r with { Profile = p with { Pantry = pantry, AllowShopping = false } }).Any(s => s.Meal.Id == "bechamel"), "available pantry");
+Check(Score(r with { Profile = p with { Favorites = ["bechamel"] } }, "bechamel") > Score(r, "bechamel"), "favorites");
+Check(Score(r with { Profile = p with { History = [new("2026-12-19", "lunch", "bechamel")] } }, "bechamel") < Score(r, "bechamel"), "recent repeat");
+var monthly = r with { Profile = p with { MealTargets = new() { ["salmon-rice"] = .25 } } };
+Check(Score(monthly, "salmon-rice") > Score(r, "salmon-rice"), "monthly target");
+Check(Score(monthly with { Profile = monthly.Profile with { History = [new("2026-12-15", "lunch", "salmon-rice")] } }, "salmon-rice") < Score(monthly, "salmon-rice"), "monthly already eaten");
+var week = engine.Plan(r); Check(week.Count == 7 && week.Select(d => d.Suggestion!.Meal.Id).Distinct().Count() == 7 && p.History.Count == 0, "weekly variety and no mutation");
+Check(engine.Plan(r with { Profile = p with { History = [new(r.Date, r.Slot, "bechamel")] } })[0].Logged, "logged meal preserved");
+Console.WriteLine("C# engine checks passed.");

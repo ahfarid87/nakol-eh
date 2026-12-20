@@ -1,0 +1,2078 @@
+{
+  "ingredients": [
+    {
+      "id": "beef",
+      "ar": "لحمة",
+      "en": "Beef"
+    },
+    {
+      "id": "mince",
+      "ar": "لحمة مفرومة",
+      "en": "Ground beef"
+    },
+    {
+      "id": "chicken",
+      "ar": "فراخ",
+      "en": "Chicken"
+    },
+    {
+      "id": "fish",
+      "ar": "سمك",
+      "en": "Fish"
+    },
+    {
+      "id": "salmon",
+      "ar": "سالمون",
+      "en": "Salmon"
+    },
+    {
+      "id": "shrimp",
+      "ar": "جمبري",
+      "en": "Shrimp"
+    },
+    {
+      "id": "egg",
+      "ar": "بيض",
+      "en": "Eggs"
+    },
+    {
+      "id": "rice",
+      "ar": "أرز",
+      "en": "Rice"
+    },
+    {
+      "id": "pasta",
+      "ar": "مكرونة",
+      "en": "Pasta"
+    },
+    {
+      "id": "bread",
+      "ar": "عيش",
+      "en": "Bread"
+    },
+    {
+      "id": "potato",
+      "ar": "بطاطس",
+      "en": "Potatoes"
+    },
+    {
+      "id": "tomato",
+      "ar": "طماطم",
+      "en": "Tomatoes"
+    },
+    {
+      "id": "onion",
+      "ar": "بصل",
+      "en": "Onions"
+    },
+    {
+      "id": "pepper",
+      "ar": "فلفل",
+      "en": "Peppers"
+    },
+    {
+      "id": "milk",
+      "ar": "لبن",
+      "en": "Milk"
+    },
+    {
+      "id": "cheese",
+      "ar": "جبنة",
+      "en": "Cheese"
+    },
+    {
+      "id": "flour",
+      "ar": "دقيق",
+      "en": "Flour"
+    },
+    {
+      "id": "lentil",
+      "ar": "عدس",
+      "en": "Lentils"
+    },
+    {
+      "id": "beans",
+      "ar": "فول",
+      "en": "Fava beans"
+    },
+    {
+      "id": "chickpea",
+      "ar": "حمص",
+      "en": "Chickpeas"
+    },
+    {
+      "id": "okra",
+      "ar": "بامية",
+      "en": "Okra"
+    },
+    {
+      "id": "molokhia",
+      "ar": "ملوخية",
+      "en": "Molokhia"
+    },
+    {
+      "id": "zucchini",
+      "ar": "كوسة",
+      "en": "Zucchini"
+    },
+    {
+      "id": "peas",
+      "ar": "بسلة",
+      "en": "Peas"
+    },
+    {
+      "id": "carrot",
+      "ar": "جزر",
+      "en": "Carrots"
+    },
+    {
+      "id": "eggplant",
+      "ar": "باذنجان",
+      "en": "Eggplant"
+    },
+    {
+      "id": "cabbage",
+      "ar": "كرنب",
+      "en": "Cabbage"
+    },
+    {
+      "id": "grape",
+      "ar": "ورق عنب",
+      "en": "Grape leaves"
+    },
+    {
+      "id": "spinach",
+      "ar": "سبانخ",
+      "en": "Spinach"
+    },
+    {
+      "id": "greenbean",
+      "ar": "فاصوليا خضراء",
+      "en": "Green beans"
+    },
+    {
+      "id": "cucumber",
+      "ar": "خيار",
+      "en": "Cucumber"
+    },
+    {
+      "id": "lettuce",
+      "ar": "خس",
+      "en": "Lettuce"
+    },
+    {
+      "id": "yogurt",
+      "ar": "زبادي",
+      "en": "Yogurt"
+    },
+    {
+      "id": "oats",
+      "ar": "شوفان",
+      "en": "Oats"
+    },
+    {
+      "id": "fruit",
+      "ar": "فاكهة",
+      "en": "Fruit"
+    },
+    {
+      "id": "tuna",
+      "ar": "تونة",
+      "en": "Tuna"
+    },
+    {
+      "id": "mushroom",
+      "ar": "مشروم",
+      "en": "Mushrooms"
+    },
+    {
+      "id": "lamb",
+      "ar": "لحم ضأن",
+      "en": "Lamb"
+    },
+    {
+      "id": "bulgur",
+      "ar": "برغل",
+      "en": "Bulgur"
+    },
+    {
+      "id": "cream",
+      "ar": "كريمة",
+      "en": "Cream"
+    },
+    {
+      "id": "corn",
+      "ar": "ذرة",
+      "en": "Corn"
+    },
+    {
+      "id": "cauliflower",
+      "ar": "قرنبيط",
+      "en": "Cauliflower"
+    },
+    {
+      "id": "broccoli",
+      "ar": "بروكلي",
+      "en": "Broccoli"
+    },
+    {
+      "id": "sausage",
+      "ar": "سجق",
+      "en": "Sausage"
+    },
+    {
+      "id": "olive",
+      "ar": "زيتون",
+      "en": "Olives"
+    },
+    {
+      "id": "sesame",
+      "ar": "طحينة / سمسم",
+      "en": "Tahini / sesame"
+    },
+    {
+      "id": "nuts",
+      "ar": "مكسرات",
+      "en": "Nuts"
+    },
+    {
+      "id": "butter",
+      "ar": "زبدة",
+      "en": "Butter"
+    },
+    {
+      "id": "honey",
+      "ar": "عسل",
+      "en": "Honey"
+    },
+    {
+      "id": "lemon",
+      "ar": "ليمون",
+      "en": "Lemon"
+    },
+    {
+      "id": "vermicelli",
+      "ar": "شعرية",
+      "en": "Vermicelli"
+    },
+    {
+      "id": "coconut",
+      "ar": "حليب جوز الهند",
+      "en": "Coconut milk"
+    },
+    {
+      "id": "soy",
+      "ar": "صويا صوص",
+      "en": "Soy sauce"
+    },
+    {
+      "id": "whitebean",
+      "ar": "فاصوليا بيضاء",
+      "en": "White beans"
+    }
+  ],
+  "meals": [
+    {
+      "id": "bechamel",
+      "ar": "مكرونة بالبشاميل",
+      "en": "Macaroni béchamel",
+      "cuisine": "egyptian",
+      "group": "meat",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "pasta",
+        "mince",
+        "milk",
+        "flour",
+        "butter",
+        "onion"
+      ],
+      "minutes": 75,
+      "cost": 2
+    },
+    {
+      "id": "kofta",
+      "ar": "كفتة مشوية وأرز",
+      "en": "Grilled kofta and rice",
+      "cuisine": "egyptian",
+      "group": "meat",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "mince",
+        "onion",
+        "rice"
+      ],
+      "minutes": 45,
+      "cost": 2
+    },
+    {
+      "id": "kabab-halla",
+      "ar": "كباب حلة وأرز",
+      "en": "Beef stew and rice",
+      "cuisine": "egyptian",
+      "group": "meat",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "beef",
+        "onion",
+        "rice"
+      ],
+      "minutes": 75,
+      "cost": 3
+    },
+    {
+      "id": "bamia",
+      "ar": "بامية باللحمة وأرز",
+      "en": "Okra with beef and rice",
+      "cuisine": "egyptian",
+      "group": "meat",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "okra",
+        "beef",
+        "tomato",
+        "onion",
+        "rice"
+      ],
+      "minutes": 70,
+      "cost": 3
+    },
+    {
+      "id": "peas-beef",
+      "ar": "بسلة وجزر باللحمة",
+      "en": "Peas and carrots with beef",
+      "cuisine": "egyptian",
+      "group": "meat",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "peas",
+        "carrot",
+        "beef",
+        "tomato",
+        "rice"
+      ],
+      "minutes": 65,
+      "cost": 3
+    },
+    {
+      "id": "beef-potato",
+      "ar": "صينية بطاطس باللحمة",
+      "en": "Beef potato bake",
+      "cuisine": "egyptian",
+      "group": "meat",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "beef",
+        "potato",
+        "tomato",
+        "onion"
+      ],
+      "minutes": 75,
+      "cost": 3
+    },
+    {
+      "id": "beef-onion",
+      "ar": "لحمة بالبصل وعيش",
+      "en": "Beef and onions with bread",
+      "cuisine": "egyptian",
+      "group": "meat",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "beef",
+        "onion",
+        "bread"
+      ],
+      "minutes": 50,
+      "cost": 3
+    },
+    {
+      "id": "hawawshi",
+      "ar": "حواوشي",
+      "en": "Hawawshi",
+      "cuisine": "egyptian",
+      "group": "meat",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "mince",
+        "bread",
+        "onion",
+        "pepper"
+      ],
+      "minutes": 40,
+      "cost": 2
+    },
+    {
+      "id": "fatta",
+      "ar": "فتة باللحمة",
+      "en": "Egyptian beef fatta",
+      "cuisine": "egyptian",
+      "group": "meat",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "beef",
+        "rice",
+        "bread",
+        "tomato"
+      ],
+      "minutes": 80,
+      "cost": 3
+    },
+    {
+      "id": "meatballs",
+      "ar": "داوود باشا وأرز",
+      "en": "Meatballs in tomato sauce",
+      "cuisine": "levant",
+      "group": "meat",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "mince",
+        "tomato",
+        "onion",
+        "rice"
+      ],
+      "minutes": 50,
+      "cost": 2
+    },
+    {
+      "id": "bolognese",
+      "ar": "مكرونة بولونيز",
+      "en": "Spaghetti bolognese",
+      "cuisine": "international",
+      "group": "meat",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "pasta",
+        "mince",
+        "tomato",
+        "onion"
+      ],
+      "minutes": 40,
+      "cost": 2
+    },
+    {
+      "id": "burger",
+      "ar": "برجر وبطاطس",
+      "en": "Beef burger and potatoes",
+      "cuisine": "international",
+      "group": "meat",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "mince",
+        "bread",
+        "potato",
+        "lettuce",
+        "tomato"
+      ],
+      "minutes": 35,
+      "cost": 2
+    },
+    {
+      "id": "kibbeh",
+      "ar": "كبة وسلطة",
+      "en": "Kibbeh and salad",
+      "cuisine": "levant",
+      "group": "meat",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "mince",
+        "bulgur",
+        "onion",
+        "cucumber",
+        "tomato"
+      ],
+      "minutes": 65,
+      "cost": 3
+    },
+    {
+      "id": "lamb-kabsa",
+      "ar": "كبسة لحم",
+      "en": "Lamb kabsa",
+      "cuisine": "gulf",
+      "group": "meat",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "lamb",
+        "rice",
+        "tomato",
+        "onion"
+      ],
+      "minutes": 85,
+      "cost": 3
+    },
+    {
+      "id": "lamb-mandi",
+      "ar": "مندي لحم",
+      "en": "Lamb mandi",
+      "cuisine": "gulf",
+      "group": "meat",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "lamb",
+        "rice",
+        "onion"
+      ],
+      "minutes": 90,
+      "cost": 3
+    },
+    {
+      "id": "steak",
+      "ar": "ستيك وخضار",
+      "en": "Steak and vegetables",
+      "cuisine": "international",
+      "group": "meat",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "beef",
+        "broccoli",
+        "carrot"
+      ],
+      "minutes": 35,
+      "cost": 3
+    },
+    {
+      "id": "sausage",
+      "ar": "سجق إسكندراني وعيش",
+      "en": "Alexandrian sausage",
+      "cuisine": "egyptian",
+      "group": "meat",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "sausage",
+        "pepper",
+        "onion",
+        "bread"
+      ],
+      "minutes": 25,
+      "cost": 2
+    },
+    {
+      "id": "lasagna",
+      "ar": "لازانيا باللحمة",
+      "en": "Beef lasagna",
+      "cuisine": "international",
+      "group": "meat",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "pasta",
+        "mince",
+        "tomato",
+        "milk",
+        "flour",
+        "cheese"
+      ],
+      "minutes": 75,
+      "cost": 3
+    },
+    {
+      "id": "molokhia",
+      "ar": "ملوخية وفراخ وأرز",
+      "en": "Molokhia with chicken and rice",
+      "cuisine": "egyptian",
+      "group": "chicken",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "molokhia",
+        "chicken",
+        "rice"
+      ],
+      "minutes": 60,
+      "cost": 2
+    },
+    {
+      "id": "chicken-potato",
+      "ar": "صينية بطاطس بالفراخ",
+      "en": "Chicken potato tray",
+      "cuisine": "egyptian",
+      "group": "chicken",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "chicken",
+        "potato",
+        "tomato",
+        "onion"
+      ],
+      "minutes": 65,
+      "cost": 2
+    },
+    {
+      "id": "grilled-chicken",
+      "ar": "فراخ مشوية وأرز وسلطة",
+      "en": "Grilled chicken, rice and salad",
+      "cuisine": "egyptian",
+      "group": "chicken",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "chicken",
+        "rice",
+        "cucumber",
+        "tomato"
+      ],
+      "minutes": 55,
+      "cost": 2
+    },
+    {
+      "id": "pane",
+      "ar": "بانيه ومكرونة",
+      "en": "Chicken schnitzel and pasta",
+      "cuisine": "egyptian",
+      "group": "chicken",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "chicken",
+        "egg",
+        "flour",
+        "bread",
+        "pasta"
+      ],
+      "minutes": 45,
+      "cost": 2
+    },
+    {
+      "id": "negresco",
+      "ar": "مكرونة نجرسكو",
+      "en": "Chicken negresco pasta",
+      "cuisine": "egyptian",
+      "group": "chicken",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "chicken",
+        "pasta",
+        "milk",
+        "flour",
+        "butter",
+        "cheese"
+      ],
+      "minutes": 60,
+      "cost": 2
+    },
+    {
+      "id": "shawarma",
+      "ar": "شاورما فراخ",
+      "en": "Chicken shawarma",
+      "cuisine": "levant",
+      "group": "chicken",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "chicken",
+        "bread",
+        "yogurt",
+        "lettuce"
+      ],
+      "minutes": 35,
+      "cost": 2
+    },
+    {
+      "id": "shish",
+      "ar": "شيش طاووق وأرز",
+      "en": "Shish tawook and rice",
+      "cuisine": "levant",
+      "group": "chicken",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "chicken",
+        "yogurt",
+        "pepper",
+        "rice"
+      ],
+      "minutes": 45,
+      "cost": 2
+    },
+    {
+      "id": "kabsa",
+      "ar": "كبسة فراخ",
+      "en": "Chicken kabsa",
+      "cuisine": "gulf",
+      "group": "chicken",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "chicken",
+        "rice",
+        "tomato",
+        "onion"
+      ],
+      "minutes": 60,
+      "cost": 2
+    },
+    {
+      "id": "mandi",
+      "ar": "مندي فراخ",
+      "en": "Chicken mandi",
+      "cuisine": "gulf",
+      "group": "chicken",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "chicken",
+        "rice",
+        "onion"
+      ],
+      "minutes": 75,
+      "cost": 2
+    },
+    {
+      "id": "biryani",
+      "ar": "برياني فراخ",
+      "en": "Chicken biryani",
+      "cuisine": "asian",
+      "group": "chicken",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "chicken",
+        "rice",
+        "yogurt",
+        "onion"
+      ],
+      "minutes": 65,
+      "cost": 2
+    },
+    {
+      "id": "butter-chicken",
+      "ar": "باتر تشيكن وأرز",
+      "en": "Butter chicken and rice",
+      "cuisine": "asian",
+      "group": "chicken",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "chicken",
+        "tomato",
+        "cream",
+        "butter",
+        "rice"
+      ],
+      "minutes": 50,
+      "cost": 3
+    },
+    {
+      "id": "chicken-curry",
+      "ar": "كاري فراخ وأرز",
+      "en": "Chicken curry and rice",
+      "cuisine": "asian",
+      "group": "chicken",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "chicken",
+        "coconut",
+        "onion",
+        "rice"
+      ],
+      "minutes": 40,
+      "cost": 2
+    },
+    {
+      "id": "chicken-fajita",
+      "ar": "فاهيتا فراخ",
+      "en": "Chicken fajitas",
+      "cuisine": "international",
+      "group": "chicken",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "chicken",
+        "pepper",
+        "onion",
+        "bread"
+      ],
+      "minutes": 30,
+      "cost": 2
+    },
+    {
+      "id": "chicken-soup",
+      "ar": "شوربة فراخ وخضار",
+      "en": "Chicken vegetable soup",
+      "cuisine": "international",
+      "group": "chicken",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "chicken",
+        "carrot",
+        "potato",
+        "onion"
+      ],
+      "minutes": 45,
+      "cost": 2
+    },
+    {
+      "id": "chicken-pasta",
+      "ar": "مكرونة بالفراخ والمشروم",
+      "en": "Chicken mushroom pasta",
+      "cuisine": "international",
+      "group": "chicken",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "chicken",
+        "pasta",
+        "mushroom",
+        "cream"
+      ],
+      "minutes": 35,
+      "cost": 2
+    },
+    {
+      "id": "chicken-stir",
+      "ar": "فراخ بالخضار وصويا",
+      "en": "Chicken vegetable stir-fry",
+      "cuisine": "asian",
+      "group": "chicken",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "chicken",
+        "pepper",
+        "carrot",
+        "soy",
+        "rice"
+      ],
+      "minutes": 30,
+      "cost": 2
+    },
+    {
+      "id": "chicken-sandwich",
+      "ar": "ساندوتش فراخ",
+      "en": "Chicken sandwich",
+      "cuisine": "international",
+      "group": "chicken",
+      "slots": [
+        "dinner"
+      ],
+      "ingredients": [
+        "chicken",
+        "bread",
+        "lettuce",
+        "tomato"
+      ],
+      "minutes": 20,
+      "cost": 2
+    },
+    {
+      "id": "fish-grill",
+      "ar": "سمك مشوي وأرز صيادية",
+      "en": "Grilled fish and sayadieh rice",
+      "cuisine": "egyptian",
+      "group": "fish",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "fish",
+        "rice",
+        "onion",
+        "lemon"
+      ],
+      "minutes": 45,
+      "cost": 2
+    },
+    {
+      "id": "fish-fried",
+      "ar": "سمك مقلي وأرز",
+      "en": "Fried fish and rice",
+      "cuisine": "egyptian",
+      "group": "fish",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "fish",
+        "flour",
+        "rice",
+        "lemon"
+      ],
+      "minutes": 40,
+      "cost": 2
+    },
+    {
+      "id": "fish-tray",
+      "ar": "صينية سمك بالخضار",
+      "en": "Fish vegetable tray",
+      "cuisine": "egyptian",
+      "group": "fish",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "fish",
+        "potato",
+        "tomato",
+        "onion"
+      ],
+      "minutes": 55,
+      "cost": 2
+    },
+    {
+      "id": "fish-tahini",
+      "ar": "سمك بالطحينة",
+      "en": "Fish with tahini",
+      "cuisine": "levant",
+      "group": "fish",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "fish",
+        "sesame",
+        "lemon",
+        "rice"
+      ],
+      "minutes": 45,
+      "cost": 2
+    },
+    {
+      "id": "fish-curry",
+      "ar": "كاري سمك وأرز",
+      "en": "Fish curry and rice",
+      "cuisine": "asian",
+      "group": "fish",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "fish",
+        "coconut",
+        "onion",
+        "rice"
+      ],
+      "minutes": 35,
+      "cost": 2
+    },
+    {
+      "id": "salmon-grill",
+      "ar": "سالمون مشوي وخضار",
+      "en": "Grilled salmon and vegetables",
+      "cuisine": "international",
+      "group": "salmon",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "salmon",
+        "broccoli",
+        "carrot",
+        "lemon"
+      ],
+      "minutes": 30,
+      "cost": 3
+    },
+    {
+      "id": "salmon-rice",
+      "ar": "سالمون وأرز",
+      "en": "Salmon and rice",
+      "cuisine": "international",
+      "group": "salmon",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "salmon",
+        "rice",
+        "lemon"
+      ],
+      "minutes": 30,
+      "cost": 3
+    },
+    {
+      "id": "salmon-pasta",
+      "ar": "مكرونة بالسالمون",
+      "en": "Salmon pasta",
+      "cuisine": "international",
+      "group": "salmon",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "salmon",
+        "pasta",
+        "cream",
+        "lemon"
+      ],
+      "minutes": 30,
+      "cost": 3
+    },
+    {
+      "id": "shrimp-rice",
+      "ar": "جمبري وأرز",
+      "en": "Shrimp and rice",
+      "cuisine": "egyptian",
+      "group": "seafood",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "shrimp",
+        "rice",
+        "onion",
+        "lemon"
+      ],
+      "minutes": 35,
+      "cost": 3
+    },
+    {
+      "id": "shrimp-pasta",
+      "ar": "مكرونة بالجمبري",
+      "en": "Shrimp pasta",
+      "cuisine": "international",
+      "group": "seafood",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "shrimp",
+        "pasta",
+        "tomato"
+      ],
+      "minutes": 30,
+      "cost": 3
+    },
+    {
+      "id": "shrimp-stir",
+      "ar": "جمبري بالخضار",
+      "en": "Shrimp stir-fry",
+      "cuisine": "asian",
+      "group": "seafood",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "shrimp",
+        "pepper",
+        "carrot",
+        "soy"
+      ],
+      "minutes": 25,
+      "cost": 3
+    },
+    {
+      "id": "tuna-sandwich",
+      "ar": "ساندوتش تونة",
+      "en": "Tuna sandwich",
+      "cuisine": "international",
+      "group": "fish",
+      "slots": [
+        "dinner"
+      ],
+      "ingredients": [
+        "tuna",
+        "bread",
+        "cucumber",
+        "lemon"
+      ],
+      "minutes": 10,
+      "cost": 1
+    },
+    {
+      "id": "tuna-salad",
+      "ar": "سلطة تونة",
+      "en": "Tuna salad",
+      "cuisine": "international",
+      "group": "fish",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "tuna",
+        "lettuce",
+        "cucumber",
+        "tomato"
+      ],
+      "minutes": 15,
+      "cost": 1
+    },
+    {
+      "id": "tuna-pasta",
+      "ar": "مكرونة بالتونة",
+      "en": "Tuna pasta",
+      "cuisine": "international",
+      "group": "fish",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "tuna",
+        "pasta",
+        "tomato"
+      ],
+      "minutes": 25,
+      "cost": 1
+    },
+    {
+      "id": "koshari",
+      "ar": "كشري مصري",
+      "en": "Egyptian koshari",
+      "cuisine": "egyptian",
+      "group": "legumes",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "rice",
+        "pasta",
+        "lentil",
+        "chickpea",
+        "onion",
+        "tomato"
+      ],
+      "minutes": 55,
+      "cost": 1
+    },
+    {
+      "id": "lentil-soup",
+      "ar": "شوربة عدس وعيش",
+      "en": "Lentil soup and bread",
+      "cuisine": "egyptian",
+      "group": "legumes",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "lentil",
+        "carrot",
+        "onion",
+        "bread"
+      ],
+      "minutes": 35,
+      "cost": 1
+    },
+    {
+      "id": "ful",
+      "ar": "فول بالزيت وعيش",
+      "en": "Ful medames and bread",
+      "cuisine": "egyptian",
+      "group": "legumes",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "beans",
+        "bread",
+        "lemon"
+      ],
+      "minutes": 15,
+      "cost": 1
+    },
+    {
+      "id": "ful-egg",
+      "ar": "فول وبيض وعيش",
+      "en": "Ful and eggs",
+      "cuisine": "egyptian",
+      "group": "legumes",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "beans",
+        "egg",
+        "bread"
+      ],
+      "minutes": 20,
+      "cost": 1
+    },
+    {
+      "id": "falafel",
+      "ar": "طعمية وسلطة وعيش",
+      "en": "Egyptian falafel",
+      "cuisine": "egyptian",
+      "group": "legumes",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "beans",
+        "onion",
+        "bread",
+        "tomato",
+        "cucumber"
+      ],
+      "minutes": 35,
+      "cost": 1
+    },
+    {
+      "id": "hummus",
+      "ar": "حمص وعيش وخضار",
+      "en": "Hummus and vegetables",
+      "cuisine": "levant",
+      "group": "legumes",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "chickpea",
+        "sesame",
+        "lemon",
+        "bread",
+        "cucumber"
+      ],
+      "minutes": 20,
+      "cost": 1
+    },
+    {
+      "id": "mujadara",
+      "ar": "مجدرة وسلطة",
+      "en": "Mujadara and salad",
+      "cuisine": "levant",
+      "group": "legumes",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "lentil",
+        "rice",
+        "onion",
+        "cucumber"
+      ],
+      "minutes": 40,
+      "cost": 1
+    },
+    {
+      "id": "chana",
+      "ar": "حمص بالكاري وأرز",
+      "en": "Chana masala and rice",
+      "cuisine": "asian",
+      "group": "legumes",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "chickpea",
+        "tomato",
+        "onion",
+        "rice"
+      ],
+      "minutes": 40,
+      "cost": 1
+    },
+    {
+      "id": "whitebeans",
+      "ar": "فاصوليا بيضاء وأرز",
+      "en": "White bean stew and rice",
+      "cuisine": "egyptian",
+      "group": "legumes",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "whitebean",
+        "tomato",
+        "onion",
+        "rice"
+      ],
+      "minutes": 55,
+      "cost": 1
+    },
+    {
+      "id": "fatteh-hummus",
+      "ar": "فتة حمص",
+      "en": "Chickpea fatteh",
+      "cuisine": "levant",
+      "group": "legumes",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "chickpea",
+        "yogurt",
+        "bread",
+        "sesame"
+      ],
+      "minutes": 25,
+      "cost": 1
+    },
+    {
+      "id": "shakshuka",
+      "ar": "شكشوكة وعيش",
+      "en": "Shakshuka and bread",
+      "cuisine": "egyptian",
+      "group": "eggs",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "egg",
+        "tomato",
+        "onion",
+        "pepper",
+        "bread"
+      ],
+      "minutes": 20,
+      "cost": 1
+    },
+    {
+      "id": "omelet",
+      "ar": "أومليت بالجبنة",
+      "en": "Cheese omelet",
+      "cuisine": "international",
+      "group": "eggs",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "egg",
+        "cheese",
+        "bread"
+      ],
+      "minutes": 15,
+      "cost": 1
+    },
+    {
+      "id": "boiled-egg",
+      "ar": "بيض مسلوق وجبنة وخيار",
+      "en": "Boiled eggs, cheese and cucumber",
+      "cuisine": "egyptian",
+      "group": "eggs",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "egg",
+        "cheese",
+        "cucumber",
+        "bread"
+      ],
+      "minutes": 15,
+      "cost": 1
+    },
+    {
+      "id": "agaa",
+      "ar": "عجة مصرية",
+      "en": "Egyptian egg frittata",
+      "cuisine": "egyptian",
+      "group": "eggs",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "egg",
+        "onion",
+        "flour",
+        "tomato"
+      ],
+      "minutes": 30,
+      "cost": 1
+    },
+    {
+      "id": "egg-potato",
+      "ar": "بيض وبطاطس",
+      "en": "Eggs and potatoes",
+      "cuisine": "international",
+      "group": "eggs",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "egg",
+        "potato",
+        "onion"
+      ],
+      "minutes": 25,
+      "cost": 1
+    },
+    {
+      "id": "scrambled",
+      "ar": "بيض مخفوق وتوست",
+      "en": "Scrambled eggs and toast",
+      "cuisine": "international",
+      "group": "eggs",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "egg",
+        "bread",
+        "butter"
+      ],
+      "minutes": 10,
+      "cost": 1
+    },
+    {
+      "id": "egg-sandwich",
+      "ar": "ساندوتش بيض",
+      "en": "Egg sandwich",
+      "cuisine": "international",
+      "group": "eggs",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "egg",
+        "bread",
+        "lettuce"
+      ],
+      "minutes": 15,
+      "cost": 1
+    },
+    {
+      "id": "zucchini",
+      "ar": "كوسة بالصلصة وأرز",
+      "en": "Zucchini stew and rice",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "zucchini",
+        "tomato",
+        "onion",
+        "rice"
+      ],
+      "minutes": 40,
+      "cost": 1
+    },
+    {
+      "id": "okra-veg",
+      "ar": "بامية بالصلصة وأرز",
+      "en": "Vegetarian okra stew",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "okra",
+        "tomato",
+        "onion",
+        "rice"
+      ],
+      "minutes": 40,
+      "cost": 1
+    },
+    {
+      "id": "peas-veg",
+      "ar": "بسلة وجزر وأرز",
+      "en": "Peas, carrots and rice",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "peas",
+        "carrot",
+        "tomato",
+        "rice"
+      ],
+      "minutes": 35,
+      "cost": 1
+    },
+    {
+      "id": "molokhia-veg",
+      "ar": "ملوخية وأرز",
+      "en": "Molokhia and rice",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "molokhia",
+        "rice"
+      ],
+      "minutes": 30,
+      "cost": 1
+    },
+    {
+      "id": "spinach",
+      "ar": "سبانخ وأرز",
+      "en": "Spinach stew and rice",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "spinach",
+        "tomato",
+        "onion",
+        "rice"
+      ],
+      "minutes": 35,
+      "cost": 1
+    },
+    {
+      "id": "greenbeans",
+      "ar": "فاصوليا خضراء وأرز",
+      "en": "Green bean stew and rice",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "greenbean",
+        "tomato",
+        "onion",
+        "rice"
+      ],
+      "minutes": 40,
+      "cost": 1
+    },
+    {
+      "id": "moussaka",
+      "ar": "مسقعة وعيش",
+      "en": "Egyptian vegetarian moussaka",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "eggplant",
+        "tomato",
+        "pepper",
+        "onion",
+        "bread"
+      ],
+      "minutes": 45,
+      "cost": 1
+    },
+    {
+      "id": "mahshi-grape",
+      "ar": "محشي ورق عنب",
+      "en": "Stuffed grape leaves",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "grape",
+        "rice",
+        "tomato",
+        "onion"
+      ],
+      "minutes": 90,
+      "cost": 2
+    },
+    {
+      "id": "mahshi-cabbage",
+      "ar": "محشي كرنب",
+      "en": "Stuffed cabbage",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "cabbage",
+        "rice",
+        "tomato",
+        "onion"
+      ],
+      "minutes": 90,
+      "cost": 1
+    },
+    {
+      "id": "mahshi-mix",
+      "ar": "محشي كوسة وفلفل",
+      "en": "Stuffed zucchini and peppers",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch"
+      ],
+      "ingredients": [
+        "zucchini",
+        "pepper",
+        "rice",
+        "tomato",
+        "onion"
+      ],
+      "minutes": 75,
+      "cost": 2
+    },
+    {
+      "id": "cauliflower",
+      "ar": "قرنبيط بالفرن",
+      "en": "Roasted cauliflower",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "cauliflower",
+        "flour",
+        "egg",
+        "bread"
+      ],
+      "minutes": 40,
+      "cost": 1
+    },
+    {
+      "id": "veg-soup",
+      "ar": "شوربة خضار وعيش",
+      "en": "Vegetable soup and bread",
+      "cuisine": "international",
+      "group": "vegetables",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "potato",
+        "carrot",
+        "zucchini",
+        "onion",
+        "bread"
+      ],
+      "minutes": 35,
+      "cost": 1
+    },
+    {
+      "id": "potato-cheese",
+      "ar": "بطاطس بالفرن وجبنة",
+      "en": "Baked potatoes and cheese",
+      "cuisine": "international",
+      "group": "vegetables",
+      "slots": [
+        "dinner"
+      ],
+      "ingredients": [
+        "potato",
+        "cheese"
+      ],
+      "minutes": 35,
+      "cost": 1
+    },
+    {
+      "id": "ratatouille",
+      "ar": "راتاتوي وخبز",
+      "en": "Ratatouille and bread",
+      "cuisine": "international",
+      "group": "vegetables",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "eggplant",
+        "zucchini",
+        "tomato",
+        "pepper",
+        "bread"
+      ],
+      "minutes": 45,
+      "cost": 2
+    },
+    {
+      "id": "fattoush",
+      "ar": "فتوش وجبنة",
+      "en": "Fattoush and cheese",
+      "cuisine": "levant",
+      "group": "vegetables",
+      "slots": [
+        "dinner"
+      ],
+      "ingredients": [
+        "lettuce",
+        "cucumber",
+        "tomato",
+        "bread",
+        "cheese",
+        "lemon"
+      ],
+      "minutes": 20,
+      "cost": 1
+    },
+    {
+      "id": "veg-rice",
+      "ar": "أرز بالخضار",
+      "en": "Vegetable rice",
+      "cuisine": "international",
+      "group": "vegetables",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "rice",
+        "peas",
+        "carrot",
+        "corn"
+      ],
+      "minutes": 30,
+      "cost": 1
+    },
+    {
+      "id": "pasta-tomato",
+      "ar": "مكرونة بالصلصة",
+      "en": "Tomato pasta",
+      "cuisine": "egyptian",
+      "group": "other",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "pasta",
+        "tomato",
+        "onion"
+      ],
+      "minutes": 25,
+      "cost": 1
+    },
+    {
+      "id": "pasta-cheese",
+      "ar": "مكرونة بالجبنة",
+      "en": "Mac and cheese",
+      "cuisine": "international",
+      "group": "other",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "pasta",
+        "milk",
+        "cheese",
+        "flour"
+      ],
+      "minutes": 30,
+      "cost": 2
+    },
+    {
+      "id": "pasta-mushroom",
+      "ar": "مكرونة بالمشروم",
+      "en": "Mushroom pasta",
+      "cuisine": "international",
+      "group": "other",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "pasta",
+        "mushroom",
+        "cream"
+      ],
+      "minutes": 30,
+      "cost": 2
+    },
+    {
+      "id": "pizza",
+      "ar": "بيتزا خضار",
+      "en": "Vegetable pizza",
+      "cuisine": "international",
+      "group": "other",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "flour",
+        "cheese",
+        "tomato",
+        "pepper",
+        "olive"
+      ],
+      "minutes": 60,
+      "cost": 2
+    },
+    {
+      "id": "cheese-sandwich",
+      "ar": "ساندوتش جبنة وخيار",
+      "en": "Cheese and cucumber sandwich",
+      "cuisine": "egyptian",
+      "group": "other",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "cheese",
+        "bread",
+        "cucumber"
+      ],
+      "minutes": 10,
+      "cost": 1
+    },
+    {
+      "id": "labneh",
+      "ar": "لبنة وزيتون وعيش",
+      "en": "Labneh, olives and bread",
+      "cuisine": "levant",
+      "group": "other",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "yogurt",
+        "olive",
+        "bread",
+        "cucumber"
+      ],
+      "minutes": 10,
+      "cost": 1
+    },
+    {
+      "id": "oats",
+      "ar": "شوفان باللبن والفاكهة",
+      "en": "Oats with milk and fruit",
+      "cuisine": "international",
+      "group": "other",
+      "slots": [
+        "breakfast"
+      ],
+      "ingredients": [
+        "oats",
+        "milk",
+        "fruit"
+      ],
+      "minutes": 10,
+      "cost": 1
+    },
+    {
+      "id": "yogurt-fruit",
+      "ar": "زبادي وفاكهة وشوفان",
+      "en": "Yogurt, fruit and oats",
+      "cuisine": "international",
+      "group": "other",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "yogurt",
+        "fruit",
+        "oats"
+      ],
+      "minutes": 5,
+      "cost": 1
+    },
+    {
+      "id": "pancakes",
+      "ar": "بان كيك وعسل",
+      "en": "Pancakes and honey",
+      "cuisine": "international",
+      "group": "other",
+      "slots": [
+        "breakfast"
+      ],
+      "ingredients": [
+        "flour",
+        "egg",
+        "milk",
+        "honey"
+      ],
+      "minutes": 25,
+      "cost": 1
+    },
+    {
+      "id": "french-toast",
+      "ar": "فرنش توست",
+      "en": "French toast",
+      "cuisine": "international",
+      "group": "other",
+      "slots": [
+        "breakfast"
+      ],
+      "ingredients": [
+        "bread",
+        "egg",
+        "milk",
+        "butter"
+      ],
+      "minutes": 15,
+      "cost": 1
+    },
+    {
+      "id": "manakish",
+      "ar": "مناقيش جبنة",
+      "en": "Cheese manakish",
+      "cuisine": "levant",
+      "group": "other",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "flour",
+        "cheese"
+      ],
+      "minutes": 40,
+      "cost": 1
+    },
+    {
+      "id": "rice-milk",
+      "ar": "أرز باللبن وفاكهة",
+      "en": "Rice pudding and fruit",
+      "cuisine": "egyptian",
+      "group": "other",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "rice",
+        "milk",
+        "fruit"
+      ],
+      "minutes": 35,
+      "cost": 1
+    },
+    {
+      "id": "cheese-salad",
+      "ar": "سلطة جبنة وخضار وعيش",
+      "en": "Cheese salad and bread",
+      "cuisine": "international",
+      "group": "other",
+      "slots": [
+        "dinner"
+      ],
+      "ingredients": [
+        "cheese",
+        "tomato",
+        "cucumber",
+        "lettuce",
+        "bread"
+      ],
+      "minutes": 15,
+      "cost": 1
+    },
+    {
+      "id": "potato-sandwich",
+      "ar": "ساندوتش بطاطس",
+      "en": "Potato sandwich",
+      "cuisine": "egyptian",
+      "group": "vegetables",
+      "slots": [
+        "breakfast",
+        "dinner"
+      ],
+      "ingredients": [
+        "potato",
+        "bread",
+        "tomato"
+      ],
+      "minutes": 20,
+      "cost": 1
+    },
+    {
+      "id": "fried-rice",
+      "ar": "أرز مقلي بالبيض والخضار",
+      "en": "Egg fried rice",
+      "cuisine": "asian",
+      "group": "eggs",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        "rice",
+        "egg",
+        "carrot",
+        "peas",
+        "soy"
+      ],
+      "minutes": 25,
+      "cost": 1
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict');const {rank,plan}=require('../wwwroot/engine.js');const {meals,ingredients}=require('../wwwroot/catalog.json');
+const p={favorites:[],blocked:[],avoid:[],cuisines:[],targets:{},mealTargets:{},pantry:{},history:[],allowShopping:true,maxMinutes:90,budget:3};
+const r={profile:p,date:'2026-12-20',slot:'lunch',excluded:[]};
+const by=id=>meals.find(m=>m.id===id);const score=(req,id)=>rank(meals,req).find(s=>s.meal.id===id)?.score;
+assert.equal(new Set(meals.map(m=>m.id)).size,meals.length);assert(meals.every(m=>m.ingredients.every(i=>ingredients.some(x=>x.id===i))));
+assert(rank(meals,r).every(s=>s.meal.slots.includes('lunch')));
+assert(!rank(meals,{...r,profile:{...p,blocked:['bechamel'],avoid:['fish'],targets:{salmon:0}}}).some(s=>s.meal.id==='bechamel'||s.meal.ingredients.includes('fish')||s.meal.group==='salmon'));
+assert.equal(rank(meals,{...r,profile:{...p,allowShopping:false}}).length,0);
+const pantry=Object.fromEntries(by('bechamel').ingredients.map(i=>[i,'home']));
+assert(rank(meals,{...r,profile:{...p,pantry,allowShopping:false}}).some(s=>s.meal.id==='bechamel'));
+assert(!rank(meals,{...r,profile:{...p,pantry:{...pantry,mince:'unavailable'}}}).some(s=>s.meal.id==='bechamel'));
+assert(score({...r,profile:{...p,favorites:['bechamel']}},'bechamel')>score(r,'bechamel'));
+assert(score({...r,profile:{...p,history:[{date:'2026-12-19',slot:'lunch',mealId:'bechamel'}]}},'bechamel')<score(r,'bechamel'));
+assert(score({...r,profile:{...p,mealTargets:{'salmon-rice':.25}}},'salmon-rice')>score(r,'salmon-rice'));
+assert(score({...r,profile:{...p,mealTargets:{'salmon-rice':.25},history:[{date:'2026-12-15',slot:'lunch',mealId:'salmon-rice'}]}},'salmon-rice')<score({...r,profile:{...p,mealTargets:{'salmon-rice':.25}}},'salmon-rice'));
+const w=plan(meals,r);assert.equal(w.length,7);assert.equal(new Set(w.map(d=>d.suggestion.meal.id)).size,7);assert.equal(p.history.length,0);
+const logged=plan(meals,{...r,profile:{...p,history:[{date:r.date,slot:r.slot,mealId:'bechamel'}]}});assert(logged[0].logged);assert.equal(logged[0].suggestion.meal.id,'bechamel');
+console.log('Catalog and offline engine checks passed.');

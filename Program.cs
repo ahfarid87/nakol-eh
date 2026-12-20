@@ -1,0 +1,13 @@
+using System.Text.Json;
+using NakolEh;
+var builder = WebApplication.CreateBuilder(args);
+var app = builder.Build();
+var catalog = JsonSerializer.Deserialize<Catalog>(File.ReadAllText(Path.Combine(app.Environment.WebRootPath, "catalog.json")), new JsonSerializerOptions(JsonSerializerDefaults.Web))!;
+var engine = new Recommender(catalog.Meals);
+app.UseDefaultFiles();
+app.UseStaticFiles();
+app.MapGet("/api/health", () => Results.Ok(new { status = "ok", meals = catalog.Meals.Count }));
+app.MapGet("/api/catalog", () => catalog);
+app.MapPost("/api/recommend", (Request request) => request.Valid() ? Results.Ok(engine.Rank(request)) : Results.BadRequest("Invalid date, slot, or profile."));
+app.MapPost("/api/plan", (Request request) => request.Valid() ? Results.Ok(engine.Plan(request)) : Results.BadRequest("Invalid date, slot, or profile."));
+app.Run();
